@@ -23,6 +23,19 @@ Ratings come mostly from the hosts of the official channel (not independent). Wh
 - **Editing:** Katana via MCP; Premiere plugin for real footage; Astra + DaVinci / After Effects. [adil-claude-opus-55-clipping-side-hustle-katana]
 - **Typical stack:** "Soul 2 for new characters, Soul Cinema for locations from scratch, Seedream 5.5 for reference images and edits, Seedance 2.5 for video. Keep all videos in 16:9." [claude-fashion-commercial-hills-72-hours]
 
+## Picking by price (the ladder)
+
+Rule: choose a model for each shot. Use an expensive one only where a cheaper one can't deliver what the shot needs (text on a product, hands in close-up, a face in dialogue, precise physics).
+
+1. **Free: unlimited models.** Test the idea and the motion on them. "Unlimited" promotions (Seedance 2.0, Kling 3.0, Nano Banana Pro) are temporary, so check `models_explore`. [adil-ai-models-tier-list-platform-guide] [adil-kling-3-multishot-physics-camera-review]
+2. **Images are nearly free:** Soul Cinema gives 8 images for 1 credit, so iterate on start frames freely. [adil-seedance-4k-cinema-animation-cgi-games-ads-review]
+3. **Models the channel doesn't cover** (MAGI-2 and others) may be several times cheaper for wide shots, B-roll and crowds. These notes have no data on them: compare with `estimate_video_cost` before choosing.
+4. **HappyWan for cheap long takes:** 45 s = 304 credits vs 720 for Seedance 2.5 (2.5× cheaper), with sound and lip sync; it cuts by itself. [short-drama-studio-monetization] [happywan-45-second-videos-review]
+5. **Kling 2.6 for the best price/quality in image-to-video with sound** (I2V only). [adil-ai-models-tier-list-platform-guide] [adil-kling-26-vs-veo-31-wan-sora-comparison]
+6. **Seedance 2.5 for hero shots:** product close-ups, hands, dialogue, complex physics. Drafts at 480p cost 3 credits/s; the final is ~16 credits/s (45 s = 720). Render the final only for the chosen take. [ai-realistic-creatures-clay-soul-seedream-seedance] [short-drama-studio-monetization]
+
+Trap: the "typical stack" below (Seedance 2.5 for all video) is the official presenters' recipe, not the cheapest path.
+
 ## Plans and credits
 
 - Starter 270 credits/month (selected models); Plus 1,200 (all models, incl. Seedance 2.5); Ultra 3,000 / 6,000 / 9,000 (more credits and parallel videos); prices change. [ai-beginners-guide-first-ad]
