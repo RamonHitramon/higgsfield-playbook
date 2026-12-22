@@ -1,13 +1,15 @@
 # Higgsfield Playbook — a Claude skill
 
-A knowledge skill for Claude (Claude Code, Claude.ai, the Agent SDK) that answers **"how is this done on Higgsfield?"** with evidence. It is built from 73 tutorial summaries from the [Higgsfield AI YouTube channel](https://www.youtube.com/@HiggsfieldAI) (December 2026).
+A hands-on Higgsfield assistant for Claude (Claude Code, Claude.ai, the Agent SDK). It is built from 73 tutorials on the [Higgsfield AI YouTube channel](https://www.youtube.com/@HiggsfieldAI) (December 2026).
 
-What's inside:
-- **Model map:** a quick pick (task → model) for images, video, audio and platform tools (Seedance, Kling, Soul / Soul Cinema / Soul ID, Seedream, Nano Banana, GPT Image, HappyWan, Cinema Studio, Marketing Studio, Vibe Motion, Supercomputer, MCP…), with strengths, limits and prices as shown in the videos.
-- **Workflows by format:** product ads, fashion and brands, UGC and content factories, short films and series, AI dramas, animation, faceless YouTube, motion graphics, VFX on real footage, Blender previs, dance, AI-assisted editing. About 60 cases with credit and time budgets.
-- **Techniques and fixes:** consistency, camera, fights and physics, acting, realism, sound, draft → final, common mistakes. Includes prompt templates quoted from the videos.
-- **Claude + Higgsfield MCP:** working patterns and the Claude skills shown on the channel.
-- **Business:** monetization models, client pricing and project budgets (as claimed in the videos).
+It works in five modes:
+1. **Advise:** which model or tool to use and how, with limits and prices as shown in the videos (Seedance, Kling, Soul / Soul Cinema / Soul ID, Seedream, Nano Banana, GPT Image, HappyWan, Cinema Studio, Elements, Marketing Studio, Vibe Motion, Supercomputer…).
+2. **Write prompts:** ready-to-paste start frames, character and product sheets, location plates, image edits, and video prompts per model (Seedance, Kling, HappyWan, Cinema Studio), including fights, dance, dialogue, creatures and prompts built from Blender blocking. Recipes come with verbatim examples from the videos.
+3. **Plan projects:** ads, short films, AI dramas, UGC, faceless YouTube, motion graphics, brands and VFX on real footage. It goes from beats to assets to a shot list to a credit budget, drawing on about 60 real cases.
+4. **Run them through the Higgsfield MCP:** a step-by-step procedure (assets → elements → drafts → finals) that always shows a price and waits for your yes before spending credits.
+5. **Fix failed takes:** symptom → cause → the cheapest fix.
+
+It also covers monetization, client pricing, and the Claude/ChatGPT patterns and skills shown on the channel.
 
 Every point cites its source video; see `references/sources.md`.
 
@@ -24,7 +26,6 @@ Restart Claude Code. The skill loads when you ask about Higgsfield.
 ## Notes
 - The skill advises; it never starts paid generations on its own and asks before spending credits.
 - Higgsfield changes fast. Prices, versions and limits are snapshots from the videos, so check the platform before you generate.
-- Pair it with a prompt-writing skill if you want ready-to-paste prompts.
 
 ## Disclaimer
 Unofficial and not affiliated with Higgsfield AI. These are independent summaries of public videos, with links to the originals. All product names belong to their owners.
