@@ -29,7 +29,7 @@ Rule: choose a model for each shot. Use an expensive one only where a cheaper on
 
 1. **Free: unlimited models.** Test the idea and the motion on them. "Unlimited" promotions (Seedance 2.0, Kling 3.0, Nano Banana Pro) are temporary, so check `models_explore`. [adil-ai-models-tier-list-platform-guide] [adil-kling-3-multishot-physics-camera-review]
 2. **Images are nearly free:** Soul Cinema gives 8 images for 1 credit, so iterate on start frames freely. [adil-seedance-4k-cinema-animation-cgi-games-ads-review]
-3. **Models the channel doesn't cover** (MAGI-2 and others) may be several times cheaper for wide shots, B-roll and crowds. These notes have no data on them: compare with `estimate_video_cost` before choosing.
+3. **Models not covered in the channel's videos** (newer ones and others listed by `models_explore`): rely only on the Higgsfield platform's own data, meaning the model's `purpose` and its `estimate_video_cost` price. Don't judge their quality until a channel video or your own test draft exists.
 4. **HappyWan for cheap long takes:** 45 s = 304 credits vs 720 for Seedance 2.5 (2.5× cheaper), with sound and lip sync; it cuts by itself. [short-drama-studio-monetization] [happywan-45-second-videos-review]
 5. **Kling 2.6 for the best price/quality in image-to-video with sound** (I2V only). [adil-ai-models-tier-list-platform-guide] [adil-kling-26-vs-veo-31-wan-sora-comparison]
 6. **Seedance 2.5 for hero shots:** product close-ups, hands, dialogue, complex physics. Drafts at 480p cost 3 credits/s; the final is ~16 credits/s (45 s = 720). Render the final only for the chosen take. [ai-realistic-creatures-clay-soul-seedream-seedance] [short-drama-studio-monetization]

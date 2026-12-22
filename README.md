@@ -11,7 +11,7 @@ It works in five modes:
 
 It also covers monetization, client pricing, and the Claude/ChatGPT patterns and skills shown on the channel.
 
-Every point cites its source video; see `references/sources.md`.
+Sources are Higgsfield only: the channel's tutorials plus the platform's own model list, prices and guides. Every point cites its source video; see `references/sources.md`.
 
 ## Install
 
